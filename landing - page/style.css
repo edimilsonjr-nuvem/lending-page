@@ -179,3 +179,273 @@ body {
     display: block;
     margin-top: 1.5rem;
 }
+
+
+/* ==================================================
+   ETAPA 01 - RESET CSS
+   ================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==================================================
+   ETAPA 02 - CONFIGURAÇÕES GLOBAIS
+   ================================================== */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F9FAFB;
+  color: #111827;
+}
+
+
+/* ==================================================
+   ETAPA 03 - BARRA DE NAVEGAÇÃO
+   ================================================== */
+
+.navbar {
+  background-color: #4F46E5;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* ==================================================
+   ETAPA 04 - LOGOTIPO E LINKS DE NAVEGAÇÃO
+   ================================================== */
+
+/* Logotipo */
+.logo {
+  color: #FFFFFF;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Lista de navegação */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Links */
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.nav-links a:hover {
+  color: #E0E7FF;
+}
+
+
+/* ==================================================
+   ETAPA 06 - SEÇÃO PRINCIPAL (HERO)
+   ================================================== */
+
+/* Estrutura da seção */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background-color: #F9FAFB;
+}
+
+/* Área de texto */
+.hero-texto {
+  /*flex: 1;*/
+  max-width: 500px;
+}
+
+/* Título principal */
+.hero-texto h1 {
+  font-size: 2.5rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafo */
+.hero-texto p {
+  font-size: 1.125rem;
+  color: #6B7280;
+  margin-bottom: 2rem;
+}
+
+/* Área da imagem */
+.hero-imagem {
+  /*flex: 1;*/ /* Permite que a imagem ocupe o espaço restante */
+  text-align: center;
+}
+
+/* Imagem responsiva */
+.hero-imagem img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ==================================================
+   ETAPA 07 - BOTÃO DE CHAMADA PARA AÇÃO (CTA)
+   ================================================== */
+
+/* Estilo do botão */
+.btn-cta {
+  background-color: #4F46E5;
+  color: #FFFFFF;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.exemplos {
+  padding: 4rem 2rem;
+  background-color: #FFFFFF;
+  text-align: center;
+}
+
+.exemplos h2 {
+  font-size: 2rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.exemplos-descricao {
+  color: #6B7280;
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+
+.exemplos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.exemplo-card {
+  background-color: #F3F4F6;
+  border-radius: 1rem;
+  overflow: hidden; 
+  max-width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.exemplo-card:hover {
+  transform: translateY(-5px);
+}
+
+.exemplo-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.exemplo-card h3 {
+  font-size: 1.25rem;
+  margin: 1rem 1rem 0.5rem;
+  color: #4F46E5;
+}
+
+.exemplo-card p {
+  color: #4B5563;
+  margin: 0 1rem 1.5rem;
+  font-size: 0.95rem;
+}
+
+/* ==================================================
+   ETAPA 08 - SEÇÃO DE APRENDIZADOS
+   ================================================== */
+
+.aprendizados {
+    padding: 4rem 2rem;
+    background-color: #F3F4F6;
+    text-align: center;
+}
+
+.aprendizados h2 {
+    font-size: 2rem;
+    color: #111827;
+    margin-bottom: 2rem;
+}
+
+/* Organização dos cards */
+.aprendizado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+/* Cards */
+.aprendizado-card {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 900px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.aprendizado-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Círculos numerados */
+.aprendizado-card::before {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background-color: #4F46E5;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Numeração de 1 a 4 */
+.aprendizado-card:nth-child(1)::before {
+    content: "1";
+}
+
+.aprendizado-card:nth-child(2)::before {
+    content: "2";
+}
+
+.aprendizado-card:nth-child(3)::before {
+    content: "3";
+}
+
+.aprendizado-card:nth-child(4)::before {
+    content: "4";
+}
+
+/* Títulos */
+.aprendizado-card h3 {
+    color: #4F46E5;
+    margin-bottom: 1rem;
+}
+
+/* Parágrafos */
+.aprendizado-card p {
+    color: #6B7280;
+}
