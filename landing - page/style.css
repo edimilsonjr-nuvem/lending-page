@@ -176,4 +176,6 @@ body {
 .depoimento span {
     color: #4F46E5;
     margin-bottom: 1rem;
+    display: block;
+    margin-top: 1.5rem;
 }
